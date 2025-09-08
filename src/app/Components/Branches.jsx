@@ -8,10 +8,10 @@ export default function CustomersContact() {
 
             <div className="max-w-7xl mx-auto relative px-12">
                 {/* outer rounded white container with subtle border */}
-                <div className="rounded-2xl border border-gray-200 overflow-hidden p-3 bg-white">
+                <div className="rounded-2xl border  border-gray-200 overflow-hidden p-3 bg-white">
 
                     {/* top center pill (overlapping) */}
-                    <div className="flex justify-center">
+                    <div className="flex justify-center absolute left-1/2  transform -translate-x-1/2 z-10">
                         <div className="relative -top-6">
                             {/* pill - matches screenshot: small, rounded, lime */}
                             <span className="inline-block bg-lime-400 text-xs  font-semibold px-4 py-1 rounded-full shadow-sm tracking-wide">
