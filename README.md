@@ -1,36 +1,139 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Fencing Justified
 
-## Getting Started
+[Live Demo → fencing-justified-project.vercel.app](https://fencing-justified-project.vercel.app/)
 
-First, run the development server:
+A modern, responsive Next.js frontend scaffolded with `create-next-app`. Built with Tailwind CSS, Swiper carousels and optimized fonts via `next/font`. Clean UI focused on product showcasing and easy customization.
+
+---
+
+## 🔥 Highlights
+
+* ✅ **Next.js (App Router)** with optimized font loading
+* ✅ **Tailwind CSS** for utility-first responsive styling
+* ✅ **Swiper** based carousels and `react-icons` for consistent iconography
+* ✅ Production-ready — deployed on **Vercel** (live link above)
+
+---
+
+## 🧭 Quick Start
+
+Clone the repository and run locally:
 
 ```bash
+# clone
+git clone https://github.com/<your-username>/fencing-justified-project.git
+cd fencing-justified-project
+
+# install dependencies
+npm install
+# or
+# yarn
+# or
+# pnpm install
+
+# development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# open http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 📦 Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* `dev` — Run Next.js in development mode (`next dev`)
+* `build` — Create an optimized production build (`next build`)
+* `start` — Run the production build (`next start`)
+* `lint` — Run the linter (if configured)
 
-## Learn More
+```bash
+npm run build
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠️ Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Next.js (App Router)
+* React
+* Tailwind CSS
+* Swiper (carousel)
+* react-icons
+* Vercel (hosting)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📁 Project Structure (recommended)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+├─ app/
+│  ├─ layout.js        # Root layout & metadata
+│  ├─ page.js          # Home page
+│  └─ (other routes/components)
+├─ public/             # static assets (images, favicon)
+├─ src/components/     # Navbar, Footer, Hero, Products, etc.
+├─ styles/             # global css (Tailwind build)
+├─ next.config.js
+├─ tailwind.config.js
+└─ package.json
+```
+
+---
+
+## ⚙️ Environment Variables
+
+This project currently does **not** require environment variables to run locally. If you add third-party services later (API keys, Stripe, Firebase, etc.), create a `.env.local` file and add those variables. When deploying on Vercel, add the same keys under **Project → Settings → Environment Variables**.
+
+Example:
+
+```
+NEXT_PUBLIC_API_URL=https://api.example.com
+```
+
+---
+
+## 📦 Deployment (Vercel)
+
+This project is already deployed on Vercel. To deploy your own copy:
+
+1. Push repository to GitHub.
+2. Go to [Vercel](https://vercel.com/) and import the repo.
+3. Vercel auto-detects Next.js; set build command to `npm run build` (default) and output directory to `.next`.
+4. Deploy — Vercel will provide a production URL and auto-deploy on every push.
+
+---
+
+## ✅ Tips & Best Practices
+
+* Keep large images inside `public/` and reference them as `/images/...` for easier caching.
+* Use `next/image` for performance when using remote images (and configure allowed domains in `next.config.js`).
+* For client components using React hooks, place `"use client"` at the top of the component file.
+* Test production build locally: `npm run build && npm start`.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repo
+2. Create a branch: `git checkout -b feature/your-feature`
+3. Commit changes: \`git commit -m "Add feature"
+4. Push: `git push origin feature/your-feature`
+5. Open a Pull Request
+
+---
+
+## 📄 License
+
+Add your preferred license (e.g., MIT) by creating a `LICENSE` file in the repository.
+
+---
+
+If you want, I can also:
+
+* generate a nice `favicon` and wire it into `app/layout.js`
+* add README badges (Vercel, license, repo size)
+* create a minimal `CONTRIBUTING.md` or `CODE_OF_CONDUCT.md`
+
+Tell me which one you want next and I'll add it.
